@@ -12,6 +12,10 @@ This Jenkins Declarative Pipeline uses a Jenkins Shared Library (`sharedlib`) to
 4. Choose **Install automatically** (select the Maven version, such as `3.10.2`) or uncheck it and enter your local Maven path.
 5. Click **Save**.
 
+
+<img width="1605" height="993" alt="image" src="https://github.com/user-attachments/assets/b4710193-a0ad-474b-9148-9b2e97d9911a" />
+
+
 ## 2. Configure Shared Library (`sharedlib`)
 1. Go to **Manage Jenkins** → **System** → **Global Trusted Pipeline Libraries**.
 2. Add a library named `sharedlib` pointing to your shared library Git repository (`https://github.com/Sonal0409/shared-library-Jenkins-June.git`) with default version `master`.
