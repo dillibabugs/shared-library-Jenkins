@@ -33,7 +33,7 @@ Create a **Pipeline** item in Jenkins (**New Item** → enter name → **Pipelin
 * **Pipeline script** *(Best for quick testing / inline setup)*: Choose **Pipeline script** in **Definition** and paste the Groovy code below directly into the **Script** box.
 * **Pipeline script from SCM** *(Best for production / version control)*: Choose **Pipeline script from SCM** in **Definition**, select **Git**, enter your repository URL and branch, set **Script Path** to `Jenkinsfile`, and store the Groovy code below in a `Jenkinsfile` in your repository.
 
-
+## Jenkinsfile
 
 ```groovy
 @Library('sharedlib') _
@@ -78,7 +78,7 @@ pipeline {
             steps {
                 // repo = shared library function defined in vars/repo.groovy
                 // Takes the repo URL as input and checks out the code
-                repo('[https://github.com/Sonal0409/DevOpsCodeDemo.git](https://github.com/Sonal0409/DevOpsCodeDemo.git)')
+                repo('https://github.com/dillibabugs/DevOpsCodeDemo-maven.git')
             }
         }
 
