@@ -1,6 +1,6 @@
 # Jenkins Shared Libraries Pipeline
 
-**Date:** 1-Dec-2026
+**Date:** 10-Dec-2026
 
 ## Overview
 This Jenkins Declarative Pipeline uses a Jenkins Shared Library (`sharedlib`) to modularize repository checkout, Maven build phases, and log filtering into reusable functions stored under the `vars/` directory.
