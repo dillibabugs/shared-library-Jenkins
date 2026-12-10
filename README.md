@@ -58,10 +58,4 @@ pipeline {
 }
 
 
-
-<img width="1869" height="985" alt="image" src="https://github.com/user-attachments/assets/7e24c3c4-6d04-4286-bc96-621b666c9de7" />
-
-
-<img width="1688" height="708" alt="image" src="https://github.com/user-attachments/assets/85865c53-c5a4-4c75-854e-bbbd6d8829bd" />
-
-
+<img width="1605" height="993" alt="image" src="https://github.com/user-attachments/assets/1efd5514-9600-4e41-aeab-6396e23f935b" />
